@@ -8,7 +8,8 @@
   <span data-i18n="presentation.loc_ism"> The Institute of Statistical Mathematics</span>,
   <span data-i18n="presentation.month.08">August</span> <span data-i18n="presentation.date.20">20th</span>~<span data-i18n="presentation.date.21">21st</span>, <span data-i18n="presentation.year.2026">2026</span>.
 - **岡原久也**. 「非推移性を考慮した一対比較データのベイズ推論」, [統計サマーセミナー2026](https://okuno.net/events/ysg2026/),
-  <span data-i18n="presentation.loc_aichi_meizanso">Meizanso, Aichi</span>, (<span data-i18n="presentation.month.08">August</span> <span data-i18n="presentation.date.05">5th</span>~<span data-i18n="presentation.date.07">7th</span>, <span data-i18n="presentation.year.2026">2026</span>).
+  <span data-i18n="presentation.loc_aichi_meizanso">Meizanso, Aichi</span>,
+  <span data-i18n="presentation.month.08">August</span> <span data-i18n="presentation.date.05">5th</span>~<span data-i18n="presentation.date.07">7th</span>, <span data-i18n="presentation.year.2026">2026</span>.
 
 **2023~2025**
 {: .year-group}
