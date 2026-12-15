@@ -26,10 +26,9 @@ redirect_from:
 - Okahara, H. and Tahata, K. (2026), "Modeling asymmetry in multi-way contingency tables with ordinal categories via *f*-divergence". *Statistical Papers*. <span style="color: red;">[<span data-i18n="home.open_access">open access</span>]</span> ([<span data-i18n="home.link_paper">publication</span>](https://link.springer.com/article/10.1007/s00362-025-01782-y), [arXiv:2405.12157](https://arxiv.org/abs/2405.12157), [![GitHub](https://img.shields.io/badge/GitHub-R--code-blue?logo=github)](https://github.com/h-okahara/GS_f)).  
 
 
+{% comment %}
 ## <span data-i18n="home.header_presentation">UPCOMING PRESENTATION</span>
-- **Okahara, H.**, Nakagawa, T. and Sugasawa, S. "Bayesian Quantification of Intransitivity in Pairwise Comparisons with Covariates", [CFE-CMStatistics 2026](https://www.cmstatistics.org/CFECMStatistics2026/),
-  <span data-i18n="presentation.loc_berlin">HTW Berlin, University of Applied Sciences, Germany,</span> <span data-i18n="presentation.status.scheduled">Scheduled for </span>
-  <span data-i18n="presentation.month.12">December</span> <span data-i18n="presentation.date.12">12th</span>~<span data-i18n="presentation.date.14">14th</span>, <span data-i18n="presentation.year.2026">2026</span>.
+{% endcomment %}
 
 {% include sections/grant.md %}
 
